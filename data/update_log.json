@@ -1,0 +1,75 @@
+[
+  {
+    "time": "2026-12-27T00:24+08:00",
+    "mode": "discover",
+    "ok": true,
+    "found": 12,
+    "accepted": 11,
+    "rejected": [
+      {
+        "name": "Eric Moo",
+        "date": "2027-05-08",
+        "why": [
+          "source pages do not mention this venue/date"
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "type": "new",
+        "id": "2027-01-09-national-stadium-a3ba51",
+        "name": "BIGBANG 2026-2027 WORLD TOUR < XX : COSMOS > IN KUALA LUMPUR"
+      },
+      {
+        "type": "new",
+        "id": "2027-01-10-national-stadium-a3ba51",
+        "name": "BIGBANG 2026-2027 WORLD TOUR < XX : COSMOS > IN KUALA LUMPUR"
+      },
+      {
+        "type": "new",
+        "id": "2027-01-02-unifi-arena-2d28fc",
+        "name": "「MOMENTⁿ」Ele Yan World Tour – Kuala Lumpur"
+      },
+      {
+        "type": "new",
+        "id": "2027-01-13-unifi-arena-1f29ed",
+        "name": "Westlife 25: The Anniversary World Tour"
+      },
+      {
+        "type": "new",
+        "id": "2027-01-14-unifi-arena-1f29ed",
+        "name": "Westlife 25: The Anniversary World Tour"
+      },
+      {
+        "type": "new",
+        "id": "2027-01-09-unifi-arena-b7fae5",
+        "name": "NCT 127 5TH TOUR 'NEO CITY : KUALA LUMPUR - THE REDLINE'"
+      },
+      {
+        "type": "new",
+        "id": "2027-01-21-unifi-arena-7b1d43",
+        "name": "PETRONAS Malaysia Open 2027"
+      },
+      {
+        "type": "new",
+        "id": "2027-01-23-national-stadium-041519",
+        "name": "Jay Chou Carnival II World Tour 2027 – Malaysia"
+      },
+      {
+        "type": "new",
+        "id": "2027-02-06-national-stadium-b3e78d",
+        "name": "RAAJA 50 - MAESTRO ILAIYARAAJA LIVE IN CONCERT"
+      },
+      {
+        "type": "new",
+        "id": "2027-03-27-national-stadium-2faebf",
+        "name": "2027 IU WORLD TOUR CONCERT in Kuala Lumpur"
+      },
+      {
+        "type": "new",
+        "id": "2027-03-28-national-stadium-2faebf",
+        "name": "2027 IU WORLD TOUR CONCERT in Kuala Lumpur"
+      }
+    ]
+  }
+]
