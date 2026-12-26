@@ -26,7 +26,8 @@
     "end_latest": "2027-01-02T22:30+08:00",
     "end_method": "estimate:concert",
     "pickup_start": "2027-01-02T21:00+08:00",
-    "pickup_end": "2027-01-02T23:00+08:00"
+    "pickup_end": "2027-01-02T23:00+08:00",
+    "image_url": "https://ak-d.tripcdn.com/images/0103w12000u77w8phDFB1.jpg?proc=source/trip"
   },
   {
     "id": "2027-01-09-unifi-arena-b7fae5",
@@ -54,7 +55,8 @@
     "end_latest": "2027-01-09T19:30+08:00",
     "end_method": "estimate:concert",
     "pickup_start": "2027-01-09T18:00+08:00",
-    "pickup_end": "2027-01-09T20:00+08:00"
+    "pickup_end": "2027-01-09T20:00+08:00",
+    "image_url": "https://starplanet.com.my/wp-content/uploads/2026/11/NCT-127-1-scaled-e1794477578176.jpeg"
   },
   {
     "id": "2027-01-09-national-stadium-a3ba51",
@@ -83,7 +85,8 @@
     "end_latest": "2027-01-10T00:00+08:00",
     "end_method": "estimate:major_concert",
     "pickup_start": "2027-01-09T22:00+08:00",
-    "pickup_end": "2027-01-10T00:30+08:00"
+    "pickup_end": "2027-01-10T00:30+08:00",
+    "image_url": "https://ime.co/wp-content/uploads/2026/08/BBKL_IG1080x1350.jpg"
   },
   {
     "id": "2027-01-10-national-stadium-a3ba51",
@@ -112,7 +115,8 @@
     "end_latest": "2027-01-10T23:00+08:00",
     "end_method": "estimate:major_concert",
     "pickup_start": "2027-01-10T21:00+08:00",
-    "pickup_end": "2027-01-10T23:30+08:00"
+    "pickup_end": "2027-01-10T23:30+08:00",
+    "image_url": "https://www.tngdigital.com.my/assets/images/bigbang.webp"
   },
   {
     "id": "2027-01-13-unifi-arena-1f29ed",
@@ -141,7 +145,8 @@
     "end_latest": "2027-01-13T22:30+08:00",
     "end_method": "estimate:concert",
     "pickup_start": "2027-01-13T21:00+08:00",
-    "pickup_end": "2027-01-13T23:00+08:00"
+    "pickup_end": "2027-01-13T23:00+08:00",
+    "image_url": null
   },
   {
     "id": "2027-01-14-unifi-arena-1f29ed",
@@ -169,7 +174,8 @@
     "end_latest": "2027-01-14T22:30+08:00",
     "end_method": "estimate:concert",
     "pickup_start": "2027-01-14T21:00+08:00",
-    "pickup_end": "2027-01-14T23:00+08:00"
+    "pickup_end": "2027-01-14T23:00+08:00",
+    "image_url": null
   },
   {
     "id": "2027-01-21-unifi-arena-7b1d43",
@@ -197,7 +203,8 @@
     "end_latest": null,
     "end_method": "unknown",
     "pickup_start": null,
-    "pickup_end": null
+    "pickup_end": null,
+    "image_url": null
   },
   {
     "id": "2027-01-23-national-stadium-041519",
@@ -226,7 +233,8 @@
     "end_latest": "2027-01-23T23:30+08:00",
     "end_method": "estimate:major_concert",
     "pickup_start": "2027-01-23T21:30+08:00",
-    "pickup_end": "2027-01-24T00:00+08:00"
+    "pickup_end": "2027-01-24T00:00+08:00",
+    "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/05/22/342384.jpg"
   },
   {
     "id": "2027-02-06-national-stadium-b3e78d",
@@ -254,7 +262,8 @@
     "end_latest": "2027-02-06T22:30+08:00",
     "end_method": "estimate:major_concert",
     "pickup_start": "2027-02-06T20:30+08:00",
-    "pickup_end": "2027-02-06T23:00+08:00"
+    "pickup_end": "2027-02-06T23:00+08:00",
+    "image_url": "https://images.t2u.io/upload/event/listing/0-53097-AWSS3dd691e6b-d212-49f7-bab3-a590b8593586-8Il5_X.png"
   },
   {
     "id": "2027-03-27-national-stadium-2faebf",
@@ -282,7 +291,8 @@
     "end_latest": "2027-03-27T23:30+08:00",
     "end_method": "estimate:major_concert",
     "pickup_start": "2027-03-27T21:30+08:00",
-    "pickup_end": "2027-03-28T00:00+08:00"
+    "pickup_end": "2027-03-28T00:00+08:00",
+    "image_url": "https://www.cinemaonline.sg/events/_images/24182217_iu2027kl.jpg"
   },
   {
     "id": "2027-03-28-national-stadium-2faebf",
@@ -311,7 +321,8 @@
     "end_latest": "2027-03-28T23:30+08:00",
     "end_method": "estimate:major_concert",
     "pickup_start": "2027-03-28T21:30+08:00",
-    "pickup_end": "2027-03-29T00:00+08:00"
+    "pickup_end": "2027-03-29T00:00+08:00",
+    "image_url": "https://www.cinemaonline.sg/events/_images/24182217_iu2027kl.jpg"
   },
   {
     "id": "2027-05-08-unifi-arena-3c3e9f",
@@ -337,6 +348,7 @@
     "end_latest": "2027-05-08T23:30+08:00",
     "end_method": "estimate:concert",
     "pickup_start": "2027-05-08T22:00+08:00",
-    "pickup_end": "2027-05-09T00:00+08:00"
+    "pickup_end": "2027-05-09T00:00+08:00",
+    "image_url": "https://cdn-sea.bookmyshow.com/prod/images/202611/83ff11d9-0081-4234-ae16-3597458592ab/og/4525x1768/EricMoo_Banner-1280_x_500_BMS-01-01-compressed.png"
   }
 ]

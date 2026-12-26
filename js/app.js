@@ -157,6 +157,33 @@ function section(cls, iconName, label, value, note, missing) {
     value && note && el("div", { class: "sec-note" }, note));
 }
 
+/** Small event poster; tap to see it full screen. Removed if it fails to load. */
+function poster(ev) {
+  const src = safeUrl(ev.image_url);
+  if (!src || !src.startsWith("https://")) return null;
+  const img = el("img", { src, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer" });
+  const btn = el("button", { type: "button", class: "poster", "aria-label": "放大海报" }, img);
+  img.addEventListener("error", () => btn.remove());
+  btn.addEventListener("click", () => openViewer(src));
+  return btn;
+}
+
+function openViewer(src) {
+  const box = document.getElementById("viewer");
+  const img = box.querySelector("img");
+  img.src = src;
+  box.hidden = false;
+  document.body.classList.add("no-scroll");
+  box.querySelector(".viewer-close").focus();
+}
+
+function closeViewer() {
+  const box = document.getElementById("viewer");
+  box.hidden = true;
+  box.querySelector("img").removeAttribute("src");
+  document.body.classList.remove("no-scroll");
+}
+
 function renderCard(ev, today) {
   const venue = state.venues[ev.venue_id];
   const cancelled = ev.status === "cancelled";
@@ -180,7 +207,8 @@ function renderCard(ev, today) {
         el("h3", { class: "card-name" }, ev.name_zh ? `${ev.name_zh}（${ev.name}）` : ev.name),
         el("p", { class: "card-venue" }, icon("mapPin"), venueShort(ev.venue_id)),
         el("p", { class: "card-crowd" }, icon("users"), crowdText(ev, venue)),
-        ev.notes_zh && el("p", { class: "card-note" }, ev.notes_zh))),
+        ev.notes_zh && el("p", { class: "card-note" }, ev.notes_zh)),
+      poster(ev)),
     !cancelled && el("div", { class: "card-times" },
       el("div", { class: "start" },
         el("div", { class: "sec-label" }, icon("clock"), ev.start_time ? "开场时间" : ev.door_time ? "入场时间" : "开场时间"),
@@ -305,6 +333,9 @@ function setup() {
       render();
     });
   });
+  const viewer = document.getElementById("viewer");
+  viewer.addEventListener("click", closeViewer);
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !viewer.hidden) closeViewer(); });
   document.getElementById("venue-select").addEventListener("change", e => {
     state.venue = e.target.value;
     render();

@@ -110,6 +110,48 @@ button:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid
   padding: 16px;
   box-shadow: var(--shadow);
 }
+.poster {
+  width: 76px;
+  height: 76px;
+  flex: none;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #eef2f8;
+  cursor: zoom-in;
+}
+.poster img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; display: block; }
+
+/* Full-screen poster viewer */
+.viewer {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom));
+  background: rgba(10, 18, 32, .98);
+}
+.viewer[hidden] { display: none; }
+.viewer img { max-width: 100%; max-height: calc(100% - 80px); object-fit: contain; border-radius: 8px; }
+.viewer-close {
+  min-height: 52px;
+  min-width: 160px;
+  border: 0;
+  border-radius: 12px;
+  background: #fff;
+  color: var(--navy);
+  font: inherit;
+  font-size: 18px;
+  font-weight: 700;
+}
+body.no-scroll { overflow: hidden; }
+.card.cancelled .poster { filter: grayscale(1); opacity: .5; }
+
 .card-top { display: flex; gap: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
 
 .date-block {
@@ -179,6 +221,7 @@ button:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid
   .app { padding-left: 8px; padding-right: 8px; }
   .card { padding: 14px 12px; }
   .date-block { width: 56px; }
+  .poster { width: 60px; height: 60px; }
   .today-title { font-size: 23px; }
   .sec.end .sec-value { font-size: 24px; }
   .venue-row label { font-size: 17px; }

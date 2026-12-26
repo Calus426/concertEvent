@@ -118,6 +118,31 @@ def verify_sources(ev: dict, venue: dict, fetch) -> str | None:
     return None
 
 
+_IMG_PATTERNS = [
+    re.compile(r'<meta[^>]+(?:property|name)=["\'](?:og:image(?::secure_url)?|twitter:image)["\'][^>]*content=["\']([^"\']+)', re.I),
+    re.compile(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\'](?:og:image|twitter:image)["\']', re.I),
+]
+
+
+# Site logos / default share images are not event posters.
+# Music-app artwork (Shazam / Apple Music / Spotify) is album art, not the event.
+_GENERIC_IMG = re.compile(r"favicon|logo|og-default|default[-_]?(?:img|image|og|share)|placeholder"
+                          r"|mzstatic\.com|scdn\.co|spotifycdn|wikimedia\.org|wikipedia\.org", re.I)
+
+
+def find_image(html: str, page_url: str) -> str | None:
+    """The page's share image (og:image), used as the event poster."""
+    from urllib.parse import urljoin
+    for pat in _IMG_PATTERNS:
+        m = pat.search(html)
+        if m:
+            url = urljoin(page_url, unescape(m.group(1).strip()))
+            if (_valid_url(url) and url.startswith("https://")
+                    and not _GENERIC_IMG.search(url)):
+                return url
+    return None
+
+
 def check_published(events: list) -> list[str]:
     """Final sanity check on the file we are about to publish."""
     errors = []

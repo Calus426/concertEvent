@@ -2,7 +2,7 @@
  * App shell: cache-first (bump VERSION when shell files change).
  * data/*.json: network-first; when offline, serve the last copy and mark it
  * with an "x-sw-cache: 1" header so the page can say the data is not fresh. */
-const VERSION = "v4";
+const VERSION = "v5";
 const SHELL = `shell-${VERSION}`;
 const DATA = "data";
 const SHELL_FILES = [

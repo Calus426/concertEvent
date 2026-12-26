@@ -21,7 +21,7 @@ from common import (EVENTS_FILE, LOG_FILE, META_FILE, PENDING_FILE, iso, load_js
                     load_venues, now_myt, save_json)
 from estimate_end_time import apply_estimates
 from merge_events import merge
-from validate_events import check_candidate, check_published, verify_sources
+from validate_events import check_candidate, check_published, find_image, verify_sources
 
 EVENT_SCHEMA = {
     "type": "object",
@@ -239,6 +239,8 @@ def main() -> int:
                              "urls": c["source_urls"]})
             continue
         c["verification"] = verdict
+        c["image_url"] = next((img for u in c["source_urls"][:4]
+                               if (html := fetch(u)) and (img := find_image(html, u))), None)
         accepted.append(c)
 
     for r in rejected:

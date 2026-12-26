@@ -85,6 +85,15 @@ class VerifyTests(unittest.TestCase):
         self.assertFalse(text_mentions(page_text("<script>2027-05-08 unifi arena</script>"),
                                        self.venue, date(2027, 5, 8))[1])
 
+    def test_find_image_skips_logos_and_album_art(self):
+        from validate_events import find_image
+        page = '<meta property="og:image" content="{}">'
+        self.assertEqual(find_image(page.format("/img/poster.jpg"), "https://t.my/e/1"),
+                         "https://t.my/img/poster.jpg")
+        self.assertIsNone(find_image(page.format("/static/favicon.png"), "https://t.my/e/1"))
+        self.assertIsNone(find_image(page.format(
+            "https://is1-ssl.mzstatic.com/image/thumb/x/800x800bb.jpg"), "https://www.shazam.com/e"))
+
     def test_verified(self):
         html = "<html><h1>Concert</h1><p>14 February 2027 at Axiata Arena, Bukit Jalil</p></html>"
         self.assertEqual(verify_sources(cand(), self.venue, lambda u: html), "verified")

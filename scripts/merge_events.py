@@ -14,7 +14,7 @@ from difflib import SequenceMatcher
 
 PRUNE_DAYS = 30
 UPDATABLE = ["name_zh", "category", "door_time", "start_time", "end_time",
-             "status", "sold_out", "expected_attendance", "is_knockout", "notes_zh"]
+             "status", "sold_out", "expected_attendance", "is_knockout", "notes_zh", "image_url"]
 # These may legitimately go back to null/false when the organiser changes plans.
 STATUS_FIELDS = {"status"}
 
@@ -89,6 +89,15 @@ def merge(existing: list, candidates: list, now_iso: str, today: date) -> tuple[
         match["last_verified"] = now_iso
         if diff:
             changes.append({"type": "changed", "id": match["id"], "name": match["name"], "diff": diff})
+
+    # Multi-night shows: a night without a poster borrows one from another night.
+    posters = {}
+    for e in events:
+        if e.get("image_url"):
+            posters.setdefault((e["venue_id"], norm(e["name"])), e["image_url"])
+    for e in events:
+        if not e.get("image_url"):
+            e["image_url"] = posters.get((e["venue_id"], norm(e["name"])))
 
     cutoff = today - timedelta(days=PRUNE_DAYS)
     events = [e for e in events
