@@ -320,8 +320,30 @@ async function load() {
   render();
 }
 
+/** Hard reload: drop every cached copy, update the service worker, load fresh. */
+async function hardReload() {
+  const btn = document.getElementById("refresh-btn");
+  btn.disabled = true;
+  btn.lastChild.textContent = "刷新中…";
+  try {
+    if ("caches" in window) {
+      const keys = await caches.keys();
+      await Promise.all(keys.map(k => caches.delete(k)));
+    }
+    if ("serviceWorker" in navigator) {
+      const regs = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(regs.map(r => r.update().catch(() => {})));
+    }
+  } finally {
+    location.replace(location.pathname + "?r=" + Date.now());
+  }
+}
+
 function setup() {
   document.getElementById("header-icon").replaceChildren(icon("car"));
+  const refreshBtn = document.getElementById("refresh-btn");
+  refreshBtn.replaceChildren(icon("refresh"), document.createTextNode("刷新"));
+  refreshBtn.addEventListener("click", hardReload);
   document.getElementById("header-cal").replaceChildren(icon("calendar"));
   document.querySelectorAll(".day-filters button").forEach(btn => {
     btn.addEventListener("click", () => {

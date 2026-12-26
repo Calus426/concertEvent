@@ -1,8 +1,8 @@
-/* Offline support.
- * App shell: cache-first (bump VERSION when shell files change).
- * data/*.json: network-first; when offline, serve the last copy and mark it
- * with an "x-sw-cache: 1" header so the page can say the data is not fresh. */
-const VERSION = "v5";
+/* Offline support. Network first for everything, so a phone with signal
+ * always shows the newest page and data; the cached copy is only used offline.
+ * Offline data responses carry "x-sw-cache: 1" so the page can say the data
+ * is not fresh. */
+const VERSION = "v6";
 const SHELL = `shell-${VERSION}`;
 const DATA = "data";
 const SHELL_FILES = [
@@ -22,15 +22,22 @@ self.addEventListener("activate", e => {
   );
 });
 
-async function networkFirstData(req) {
-  const cache = await caches.open(DATA);
+function cacheKey(req) {
+  return req.url.split("?")[0];
+}
+
+async function networkFirst(req, cacheName, markOffline) {
+  const cache = await caches.open(cacheName);
   try {
-    const res = await fetch(req, { cache: "no-store" });
-    if (res.ok) cache.put(req.url.split("?")[0], res.clone());
+    // "no-cache" = always ask the server; cheap thanks to ETags.
+    const res = await fetch(req, { cache: "no-cache" });
+    if (res.ok) cache.put(cacheKey(req), res.clone());
     return res;
   } catch {
-    const hit = await cache.match(req.url.split("?")[0]);
-    if (!hit) throw new Error("offline and no cached data");
+    let hit = await cache.match(cacheKey(req));
+    if (!hit && req.mode === "navigate") hit = await caches.match("index.html", { ignoreSearch: true });
+    if (!hit) return Response.error();
+    if (!markOffline) return hit;
     const headers = new Headers(hit.headers);
     headers.set("x-sw-cache", "1");
     return new Response(await hit.blob(), { status: 200, headers });
@@ -40,12 +47,6 @@ async function networkFirstData(req) {
 self.addEventListener("fetch", e => {
   const url = new URL(e.request.url);
   if (e.request.method !== "GET" || url.origin !== location.origin) return;
-  if (url.pathname.includes("/data/")) {
-    e.respondWith(networkFirstData(e.request));
-    return;
-  }
-  e.respondWith(
-    caches.match(e.request, { ignoreSearch: true }).then(hit => hit || fetch(e.request).catch(() =>
-      e.request.mode === "navigate" ? caches.match("index.html") : Response.error())),
-  );
+  const isData = url.pathname.includes("/data/");
+  e.respondWith(networkFirst(e.request, isData ? DATA : SHELL, isData));
 });
