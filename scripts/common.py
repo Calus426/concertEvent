@@ -12,6 +12,7 @@ META_FILE = DATA_DIR / "meta.json"
 VENUES_FILE = DATA_DIR / "venues.json"
 SETTINGS_FILE = ROOT / "config" / "settings.json"
 LOG_FILE = DATA_DIR / "update_log.json"
+PENDING_FILE = DATA_DIR / "pending.json"
 
 # Malaysia has no DST, so a fixed offset is exact and needs no tzdata package.
 MYT = timezone(timedelta(hours=8), "MYT")

@@ -78,6 +78,13 @@ class VerifyTests(unittest.TestCase):
             self.assertTrue(text_mentions(page_text(f"<p>Axiata Arena {s}</p>"), self.venue, d)[1], s)
         self.assertFalse(text_mentions("axiata arena 4 feb 2027", self.venue, d)[1])
 
+    def test_json_ld_is_kept(self):
+        html = ('<script>junk 2027-05-08</script><script type="application/ld+json">'
+                '{"startDate":"2027-05-08T20:00","location":{"name":"Unifi Arena Bukit Jalil"}}</script>')
+        self.assertEqual(text_mentions(page_text(html), self.venue, date(2027, 5, 8)), (True, True))
+        self.assertFalse(text_mentions(page_text("<script>2027-05-08 unifi arena</script>"),
+                                       self.venue, date(2027, 5, 8))[1])
+
     def test_verified(self):
         html = "<html><h1>Concert</h1><p>14 February 2027 at Axiata Arena, Bukit Jalil</p></html>"
         self.assertEqual(verify_sources(cand(), self.venue, lambda u: html), "verified")

@@ -17,7 +17,7 @@ from datetime import timedelta
 import anthropic
 import requests
 
-from common import (EVENTS_FILE, LOG_FILE, META_FILE, iso, load_json, load_settings,
+from common import (EVENTS_FILE, LOG_FILE, META_FILE, PENDING_FILE, iso, load_json, load_settings,
                     load_venues, now_myt, save_json)
 from estimate_end_time import apply_estimates
 from merge_events import merge
@@ -77,11 +77,12 @@ Rules:
 - expected_attendance: only if a source states a number; else null.
 - is_knockout: true for football knockout/final matches that can go to extra time; else null.
 - status: "cancelled" or "postponed" only when a source says so.
-- source_urls: 1-4 URLs of the pages that state the date and venue, most official first. Pages must be specific to this event, not a search page or home page.
+- source_urls: 1-4 URLs of pages that themselves state BOTH this date and this venue, most official first. Best: the event's own ticketing page (e.g. my.bookmyshow.com/events/..., ticket2u.com.my/event/..., livenation.asia) or a news article about this show. Our program opens every URL and rejects the event if the page does not show the venue and date. Do not use artist tour-list pages, aggregators that only list a city (e.g. eventworld, songkick performer pages), search pages or home pages.
+- If you only find a hint (e.g. "Kuala Lumpur, 2027") without a page confirming date and venue, keep searching for the confirming page; if none is found, leave the event out.
 - Include big sports events (football matches, badminton, etc.) and large exhibitions as well as concerts."""
 
 
-def build_prompt(mode: str, today, lookahead: int, known: list) -> str:
+def build_prompt(mode: str, today, lookahead: int, known: list, pending: list | None = None) -> str:
     end = today + timedelta(days=lookahead)
     if mode == "recheck":
         scope = (f"Today is {today.isoformat()} ({today.strftime('%A')}) in Malaysia. "
@@ -95,7 +96,13 @@ def build_prompt(mode: str, today, lookahead: int, known: list) -> str:
                  f"{end.isoformat()}. Also re-check the known events below for changed times, "
                  "postponements or cancellations, and report them again with current details.")
     known_txt = json.dumps(known, ensure_ascii=False) if known else "[]"
-    return f"{scope}\n\nKnown events already in our list:\n{known_txt}\n\nReturn the result as JSON."
+    prompt = f"{scope}\n\nKnown events already in our list:\n{known_txt}\n"
+    if pending:
+        prompt += ("\nUnconfirmed events from the last search (our program could not confirm them on the "
+                   "pages given). For each, look for the event's own ticketing page or a news article that "
+                   "states the date and venue, and report it with that URL if found:\n"
+                   + json.dumps(pending, ensure_ascii=False) + "\n")
+    return prompt + "\nReturn the result as JSON."
 
 
 def ask_claude(settings: dict, prompt: str, mode: str) -> list:
@@ -200,8 +207,12 @@ def main() -> int:
         and (args.mode == "discover" or e["date"] <= (today + timedelta(days=1)).isoformat())
     ]
 
+    # Events rejected last time get a second chance with a request for better sources.
+    pending = [p for p in (load_json(PENDING_FILE, []) or []) if (p.get("date") or "") >= today.isoformat()]
+
     try:
-        raw = ask_claude(settings, build_prompt(args.mode, today, settings["lookahead_days"], known),
+        raw = ask_claude(settings, build_prompt(args.mode, today, settings["lookahead_days"], known,
+                                                pending if args.mode == "discover" else None),
                          args.mode)
     except (anthropic.APIError, RuntimeError, json.JSONDecodeError, KeyError) as e:
         log(f"ERROR: AI search failed, keeping existing data: {e!r}")
@@ -218,12 +229,14 @@ def main() -> int:
     for c in raw:
         problems = check_candidate(c, venues, today, settings["lookahead_days"])
         if problems:
-            rejected.append({"name": c.get("name"), "date": c.get("date"), "why": problems})
+            rejected.append({"name": c.get("name"), "date": c.get("date"), "why": problems,
+                             "urls": c.get("source_urls")})
             continue
         verdict = verify_sources(c, venues[c["venue_id"]], fetch)
         if verdict is None:
-            rejected.append({"name": c["name"], "date": c["date"],
-                             "why": ["source pages do not mention this venue/date"]})
+            rejected.append({"name": c["name"], "venue_id": c["venue_id"], "date": c["date"],
+                             "why": ["source pages do not mention this venue/date"],
+                             "urls": c["source_urls"]})
             continue
         c["verification"] = verdict
         accepted.append(c)
@@ -254,6 +267,9 @@ def main() -> int:
     else:
         save_json(EVENTS_FILE, merged)
         save_json(META_FILE, meta)
+        if args.mode == "discover":
+            save_json(PENDING_FILE, [{k: r.get(k) for k in ("name", "venue_id", "date")}
+                                     for r in rejected if r.get("venue_id")])
     write_log({"time": iso(now), "mode": args.mode, "ok": True,
                "found": len(raw), "accepted": len(accepted), "rejected": rejected,
                "changes": changes}, args.dry_run)

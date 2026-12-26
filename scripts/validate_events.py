@@ -58,8 +58,10 @@ def check_candidate(ev: dict, venues: dict, today: date, lookahead_days: int) ->
 
 
 def page_text(html: str) -> str:
-    html = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", html)
-    # Keep JSON-LD/meta content: many ticket sites put dates only there.
+    # Keep JSON-LD (structured event data): many ticket sites put the date and
+    # venue only there. Drop every other script and style block.
+    html = re.sub(r"(?is)<script(?![^>]*ld\+json)[^>]*>.*?</script>", " ", html)
+    html = re.sub(r"(?is)<style[^>]*>.*?</style>", " ", html)
     text = re.sub(r"(?s)<[^>]+>", " ", html)
     return re.sub(r"\s+", " ", unescape(text)).lower()
 

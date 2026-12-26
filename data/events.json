@@ -312,5 +312,31 @@
     "end_method": "estimate:major_concert",
     "pickup_start": "2027-03-28T21:30+08:00",
     "pickup_end": "2027-03-29T00:00+08:00"
+  },
+  {
+    "id": "2027-05-08-unifi-arena-3c3e9f",
+    "name": "Eric Moo - All the Best 40th Anniversary Tour",
+    "venue_id": "unifi-arena",
+    "date": "2027-05-08",
+    "name_zh": "巫启贤 “ALL THE BEST” 40 周年金曲世界巡回演唱会",
+    "category": "concert",
+    "door_time": null,
+    "start_time": "20:00",
+    "end_time": null,
+    "status": "scheduled",
+    "sold_out": null,
+    "expected_attendance": null,
+    "is_knockout": null,
+    "notes_zh": null,
+    "source_url": "https://my.bookmyshow.com/en/events/wu-qi-xian-2027/BMSERM27",
+    "extra_sources": [],
+    "verification": "verified",
+    "first_seen": "2026-12-27T00:32+08:00",
+    "last_verified": "2026-12-27T00:32+08:00",
+    "end_earliest": "2027-05-08T22:30+08:00",
+    "end_latest": "2027-05-08T23:30+08:00",
+    "end_method": "estimate:concert",
+    "pickup_start": "2027-05-08T22:00+08:00",
+    "pickup_end": "2027-05-09T00:00+08:00"
   }
 ]
