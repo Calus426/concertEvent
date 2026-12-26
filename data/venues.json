@@ -1,0 +1,39 @@
+[
+  {
+    "id": "national-stadium",
+    "name_zh": "国家体育场",
+    "full_name_zh": "武吉加里尔国家体育场",
+    "name_en": "TM National Stadium",
+    "aliases": [
+      "TM National Stadium",
+      "National Stadium Bukit Jalil",
+      "Bukit Jalil National Stadium",
+      "Stadium Nasional Bukit Jalil",
+      "Stadium Nasional TM",
+      "Bukit Jalil Stadium"
+    ],
+    "capacity": 87411,
+    "crowd_label_zh": "超多人（约 5–8 万）",
+    "crowd_level": 3,
+    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=National+Stadium+Bukit+Jalil",
+    "short": "Stadium"
+  },
+  {
+    "id": "unifi-arena",
+    "name_zh": "室内体育馆",
+    "full_name_zh": "武吉加里尔室内体育馆",
+    "name_en": "Unifi Arena",
+    "aliases": [
+      "Unifi Arena",
+      "Axiata Arena",
+      "Putra Indoor Stadium",
+      "Stadium Putra Bukit Jalil",
+      "Bukit Jalil Indoor Stadium"
+    ],
+    "capacity": 16000,
+    "crowd_label_zh": "很多人（约 1–1.6 万）",
+    "crowd_level": 2,
+    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Axiata+Arena+Bukit+Jalil",
+    "short": "Arena"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "timezone": "Asia/Kuala_Lumpur",
+  "utc_offset": "+08:00",
+  "lookahead_days": 180,
+
+  "ai": {
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "max_web_searches": 10,
+    "max_web_fetches": 10,
+    "max_tokens": 32000
+  },
+
+  "durations_minutes": {
+    "concert":        { "min": 150, "max": 210 },
+    "major_concert":  { "min": 150, "max": 240 },
+    "festival":       { "min": 240, "max": 480 },
+    "football":       { "min": 115, "max": 135 },
+    "football_knockout": { "min": 115, "max": 170 },
+    "sports":         { "min": 120, "max": 240 },
+    "exhibition":     { "min": 360, "max": 600 },
+    "other":          { "min": 120, "max": 240 }
+  },
+
+  "pickup_window": {
+    "before_earliest_end_minutes": 30,
+    "after_latest_end_minutes": 30
+  },
+
+  "validation": {
+    "request_timeout_seconds": 20,
+    "min_sources_if_unverifiable": 2
+  }
+}
