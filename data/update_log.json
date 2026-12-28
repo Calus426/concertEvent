@@ -1,5 +1,14 @@
 [
   {
+    "time": "2026-12-28T10:42+08:00",
+    "mode": "discover",
+    "ok": true,
+    "found": 0,
+    "accepted": 0,
+    "rejected": [],
+    "changes": []
+  },
+  {
     "time": "2026-12-27T00:24+08:00",
     "mode": "discover",
     "ok": true,
