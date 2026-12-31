@@ -1,5 +1,147 @@
 [
   {
+    "time": "2026-12-31T11:28+08:00",
+    "mode": "discover",
+    "ok": true,
+    "found": 14,
+    "accepted": 14,
+    "rejected": [],
+    "changes": [
+      {
+        "type": "changed",
+        "id": "2027-01-09-national-stadium-a3ba51",
+        "name": "BIGBANG 2026-2027 WORLD TOUR < XX : COSMOS > IN KUALA LUMPUR",
+        "diff": {
+          "image_url": [
+            "https://ime.co/wp-content/uploads/2026/08/BBKL_IG1080x1350.jpg",
+            "https://www.tngdigital.com.my/assets/images/bigbang.webp"
+          ]
+        }
+      },
+      {
+        "type": "changed",
+        "id": "2027-01-09-unifi-arena-b7fae5",
+        "name": "NCT 127 5TH TOUR 'NEO CITY : KUALA LUMPUR - THE REDLINE'",
+        "diff": {
+          "notes_zh": [
+            null,
+            "开场时间未在页面公布"
+          ]
+        }
+      },
+      {
+        "type": "changed",
+        "id": "2027-01-13-unifi-arena-1f29ed",
+        "name": "Westlife 25: The Anniversary World Tour",
+        "diff": {
+          "notes_zh": [
+            "各平台开演时间略有不同（19:00/20:00），请以官方为准",
+            "演出时间待定"
+          ],
+          "image_url": [
+            null,
+            "https://dynamicmedia.livenationinternational.com/x/t/a/f868fd4b-afa3-4943-ac01-0f1900d6c2f3.jpg"
+          ]
+        }
+      },
+      {
+        "type": "changed",
+        "id": "2027-01-14-unifi-arena-1f29ed",
+        "name": "Westlife 25: The Anniversary World Tour",
+        "diff": {
+          "notes_zh": [
+            "各平台开演时间略有不同（19:00/20:00），请以官方为准",
+            "加场；演出时间待定"
+          ],
+          "image_url": [
+            null,
+            "https://dynamicmedia.livenationinternational.com/x/t/a/f868fd4b-afa3-4943-ac01-0f1900d6c2f3.jpg"
+          ]
+        }
+      },
+      {
+        "type": "changed",
+        "id": "2027-02-06-national-stadium-b3e78d",
+        "name": "RAAJA 50 - MAESTRO ILAIYARAAJA LIVE IN CONCERT",
+        "diff": {
+          "notes_zh": [
+            "主办方目标观众约6万人；票价自RM99起，售票日期待公布",
+            "开场时间未在页面公布"
+          ],
+          "image_url": [
+            "https://images.t2u.io/upload/event/listing/0-53097-AWSS3dd691e6b-d212-49f7-bab3-a590b8593586-8Il5_X.png",
+            "https://www.malaymail.com/malaymail/uploads/images/2026/12/30/381200.webp"
+          ]
+        }
+      },
+      {
+        "type": "changed",
+        "id": "2027-03-27-national-stadium-2faebf",
+        "name": "2027 IU WORLD TOUR CONCERT in Kuala Lumpur",
+        "diff": {
+          "notes_zh": [
+            "部分报道提及IU巡演日程有延期，请以主办方iMe公告为准",
+            "开场时间未在页面公布"
+          ],
+          "image_url": [
+            "https://www.cinemaonline.sg/events/_images/24182217_iu2027kl.jpg",
+            "https://www.malaymail.com/malaymail/uploads/images/2026/11/23/375853.webp"
+          ]
+        }
+      },
+      {
+        "type": "changed",
+        "id": "2027-03-28-national-stadium-2faebf",
+        "name": "2027 IU WORLD TOUR CONCERT in Kuala Lumpur",
+        "diff": {
+          "notes_zh": [
+            "部分报道提及IU巡演日程有延期，请以主办方iMe公告为准",
+            "开场时间未在页面公布"
+          ],
+          "image_url": [
+            "https://www.cinemaonline.sg/events/_images/24182217_iu2027kl.jpg",
+            "https://www.malaymail.com/malaymail/uploads/images/2026/11/23/375853.webp"
+          ]
+        }
+      },
+      {
+        "type": "new",
+        "id": "2027-05-01-unifi-arena-c8343e",
+        "name": "SLAM and EXISTS - The Greatest Hits"
+      },
+      {
+        "type": "changed",
+        "id": "2027-05-08-unifi-arena-3c3e9f",
+        "name": "Eric Moo - All the Best 40th Anniversary Tour",
+        "diff": {
+          "notes_zh": [
+            null,
+            "开场时间未在页面公布"
+          ],
+          "image_url": [
+            "https://cdn-sea.bookmyshow.com/prod/images/202611/83ff11d9-0081-4234-ae16-3597458592ab/og/4525x1768/EricMoo_Banner-1280_x_500_BMS-01-01-compressed.png",
+            "https://www.malaymail.com/malaymail/uploads/images/2026/12/30/381200.webp"
+          ]
+        }
+      },
+      {
+        "type": "new",
+        "id": "2027-05-09-unifi-arena-3fd1ba",
+        "name": "World's Best Mom Concert"
+      },
+      {
+        "type": "new",
+        "id": "2027-06-12-national-stadium-90b611",
+        "name": "A.R. Rahman The Wonderment Tour"
+      },
+      {
+        "type": "new",
+        "id": "2027-06-26-unifi-arena-009b30",
+        "name": "Hujan"
+      }
+    ]
+  },
+  {
     "time": "2026-12-28T10:42+08:00",
     "mode": "discover",
     "ok": true,

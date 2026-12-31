@@ -43,14 +43,14 @@
     "sold_out": null,
     "expected_attendance": null,
     "is_knockout": null,
-    "notes_zh": null,
+    "notes_zh": "开场时间未在页面公布",
     "source_url": "https://x.com/NCTsmtown_127/status/2121108885931258300",
     "extra_sources": [
       "https://starplanet.com.my/show/nct127kl2027/"
     ],
     "verification": "verified",
     "first_seen": "2026-12-27T00:24+08:00",
-    "last_verified": "2026-12-27T00:24+08:00",
+    "last_verified": "2026-12-31T11:28+08:00",
     "end_earliest": "2027-01-09T18:30+08:00",
     "end_latest": "2027-01-09T19:30+08:00",
     "end_method": "estimate:concert",
@@ -76,17 +76,18 @@
     "source_url": "https://ime.co/blog/tour/bigbang-2026-2027-world-tour-in-kuala-lumpur-malaysia/",
     "extra_sources": [
       "https://www.tngdigital.com.my/blog/bigbang-malaysia-2026-2027-tour/",
-      "https://www.imperiallexiskl.com/offers/upcoming-events/music-concerts"
+      "https://www.imperiallexiskl.com/offers/upcoming-events/music-concerts",
+      "https://newswav.com/article/bigbang-jay-chou-and-a-r-rahman-lead-kl-s-star-studded-2027-concert-calenda-A2612_h029s2"
     ],
     "verification": "verified",
     "first_seen": "2026-12-27T00:24+08:00",
-    "last_verified": "2026-12-27T00:24+08:00",
+    "last_verified": "2026-12-31T11:28+08:00",
     "end_earliest": "2027-01-09T22:30+08:00",
     "end_latest": "2027-01-10T00:00+08:00",
     "end_method": "estimate:major_concert",
     "pickup_start": "2027-01-09T22:00+08:00",
     "pickup_end": "2027-01-10T00:30+08:00",
-    "image_url": "https://ime.co/wp-content/uploads/2026/08/BBKL_IG1080x1350.jpg"
+    "image_url": "https://www.tngdigital.com.my/assets/images/bigbang.webp"
   },
   {
     "id": "2027-01-10-national-stadium-a3ba51",
@@ -106,11 +107,12 @@
     "source_url": "https://www.tngdigital.com.my/blog/bigbang-malaysia-2026-2027-tour/",
     "extra_sources": [
       "https://www.imperiallexiskl.com/offers/upcoming-events/music-concerts",
-      "https://ime.co/blog/tour/bigbang-2026-2027-world-tour-in-kuala-lumpur-malaysia/"
+      "https://ime.co/blog/tour/bigbang-2026-2027-world-tour-in-kuala-lumpur-malaysia/",
+      "https://newswav.com/article/bigbang-jay-chou-and-a-r-rahman-lead-kl-s-star-studded-2027-concert-calenda-A2612_h029s2"
     ],
     "verification": "verified",
     "first_seen": "2026-12-27T00:24+08:00",
-    "last_verified": "2026-12-27T00:24+08:00",
+    "last_verified": "2026-12-31T11:28+08:00",
     "end_earliest": "2027-01-10T21:30+08:00",
     "end_latest": "2027-01-10T23:00+08:00",
     "end_method": "estimate:major_concert",
@@ -132,21 +134,22 @@
     "sold_out": null,
     "expected_attendance": null,
     "is_knockout": null,
-    "notes_zh": "各平台开演时间略有不同（19:00/20:00），请以官方为准",
+    "notes_zh": "演出时间待定",
     "source_url": "https://www.shazam.com/event/21d57b12-2405-4522-8f95-a5e023003f07",
     "extra_sources": [
       "https://music.apple.com/ca/concerts/ce.21d57b12-2405-4522-8f95-a5e023003f07",
-      "https://www.imperiallexiskl.com/offers/upcoming-events/music-concerts"
+      "https://www.imperiallexiskl.com/offers/upcoming-events/music-concerts",
+      "https://www.livenation.my/event/westlife-25-the-anniversary-world-tour-kuala-lumpur-tickets-edp1686551"
     ],
     "verification": "verified",
     "first_seen": "2026-12-27T00:24+08:00",
-    "last_verified": "2026-12-27T00:24+08:00",
+    "last_verified": "2026-12-31T11:28+08:00",
     "end_earliest": "2027-01-13T21:30+08:00",
     "end_latest": "2027-01-13T22:30+08:00",
     "end_method": "estimate:concert",
     "pickup_start": "2027-01-13T21:00+08:00",
     "pickup_end": "2027-01-13T23:00+08:00",
-    "image_url": null
+    "image_url": "https://dynamicmedia.livenationinternational.com/x/t/a/f868fd4b-afa3-4943-ac01-0f1900d6c2f3.jpg"
   },
   {
     "id": "2027-01-14-unifi-arena-1f29ed",
@@ -162,20 +165,21 @@
     "sold_out": null,
     "expected_attendance": null,
     "is_knockout": null,
-    "notes_zh": "各平台开演时间略有不同（19:00/20:00），请以官方为准",
+    "notes_zh": "加场；演出时间待定",
     "source_url": "https://www.bandsintown.com/e/108664799-westlife-at-axiata-arena",
     "extra_sources": [
-      "https://www.imperiallexiskl.com/offers/upcoming-events/music-concerts"
+      "https://www.imperiallexiskl.com/offers/upcoming-events/music-concerts",
+      "https://www.livenation.my/event/westlife-25-the-anniversary-world-tour-kuala-lumpur-tickets-edp1686551"
     ],
     "verification": "verified",
     "first_seen": "2026-12-27T00:24+08:00",
-    "last_verified": "2026-12-27T00:24+08:00",
+    "last_verified": "2026-12-31T11:28+08:00",
     "end_earliest": "2027-01-14T21:30+08:00",
     "end_latest": "2027-01-14T22:30+08:00",
     "end_method": "estimate:concert",
     "pickup_start": "2027-01-14T21:00+08:00",
     "pickup_end": "2027-01-14T23:00+08:00",
-    "image_url": null
+    "image_url": "https://dynamicmedia.livenationinternational.com/x/t/a/f868fd4b-afa3-4943-ac01-0f1900d6c2f3.jpg"
   },
   {
     "id": "2027-01-21-unifi-arena-7b1d43",
@@ -224,11 +228,12 @@
     "source_url": "https://www.malaymail.com/news/showbiz/2026/05/22/mandopop-king-jay-chou-to-return-to-malaysia-in-2027-carnival-ii-world-tour-concert/220956",
     "extra_sources": [
       "https://hype.my/jay-chou-to-bring-carnival-ii-world-tour-to-kl-in-january-2027/",
-      "https://x.com/TMGMgroup/status/2057363540097261783"
+      "https://x.com/TMGMgroup/status/2057363540097261783",
+      "https://www.klook.com/event-detail/101030786-2026-jay-chou-tour-malaysia/"
     ],
     "verification": "verified",
     "first_seen": "2026-12-27T00:24+08:00",
-    "last_verified": "2026-12-27T00:24+08:00",
+    "last_verified": "2026-12-31T11:28+08:00",
     "end_earliest": "2027-01-23T22:00+08:00",
     "end_latest": "2027-01-23T23:30+08:00",
     "end_method": "estimate:major_concert",
@@ -250,20 +255,21 @@
     "sold_out": null,
     "expected_attendance": 60000,
     "is_knockout": null,
-    "notes_zh": "主办方目标观众约6万人；票价自RM99起，售票日期待公布",
+    "notes_zh": "开场时间未在页面公布",
     "source_url": "https://www.ticket2u.com.my/event/53097/raaja-50-maestro-ilaiyaraaja-live-in-concert",
     "extra_sources": [
-      "https://www.malaymail.com/news/showbiz/2026/11/17/tamil-music-maestro-ilaiyaraaja-to-malaysian-fans-thanks-for-keeping-it-quiet-and-see-you-at-bukit-jalil-feb-2027/243648"
+      "https://www.malaymail.com/news/showbiz/2026/11/17/tamil-music-maestro-ilaiyaraaja-to-malaysian-fans-thanks-for-keeping-it-quiet-and-see-you-at-bukit-jalil-feb-2027/243648",
+      "https://newswav.com/article/bigbang-jay-chou-and-a-r-rahman-lead-kl-s-star-studded-2027-concert-calenda-A2612_h029s2"
     ],
     "verification": "verified",
     "first_seen": "2026-12-27T00:24+08:00",
-    "last_verified": "2026-12-27T00:24+08:00",
+    "last_verified": "2026-12-31T11:28+08:00",
     "end_earliest": "2027-02-06T21:00+08:00",
     "end_latest": "2027-02-06T22:30+08:00",
     "end_method": "estimate:major_concert",
     "pickup_start": "2027-02-06T20:30+08:00",
     "pickup_end": "2027-02-06T23:00+08:00",
-    "image_url": "https://images.t2u.io/upload/event/listing/0-53097-AWSS3dd691e6b-d212-49f7-bab3-a590b8593586-8Il5_X.png"
+    "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/30/381200.webp"
   },
   {
     "id": "2027-03-27-national-stadium-2faebf",
@@ -279,20 +285,21 @@
     "sold_out": null,
     "expected_attendance": null,
     "is_knockout": null,
-    "notes_zh": "部分报道提及IU巡演日程有延期，请以主办方iMe公告为准",
+    "notes_zh": "开场时间未在页面公布",
     "source_url": "https://events.tabnow.my/details.aspx?id=368",
     "extra_sources": [
-      "https://myc.my/articles/5459/iu-announces-2027-world-tour-with-two-night-kuala-lumpur-concert-in-march"
+      "https://myc.my/articles/5459/iu-announces-2027-world-tour-with-two-night-kuala-lumpur-concert-in-march",
+      "https://www.malaymail.com/news/showbiz/2026/11/23/iu-to-bring-2027-world-tour-to-kuala-lumpur-for-two-night-concert/244375"
     ],
     "verification": "verified",
     "first_seen": "2026-12-27T00:24+08:00",
-    "last_verified": "2026-12-27T00:24+08:00",
+    "last_verified": "2026-12-31T11:28+08:00",
     "end_earliest": "2027-03-27T22:00+08:00",
     "end_latest": "2027-03-27T23:30+08:00",
     "end_method": "estimate:major_concert",
     "pickup_start": "2027-03-27T21:30+08:00",
     "pickup_end": "2027-03-28T00:00+08:00",
-    "image_url": "https://www.cinemaonline.sg/events/_images/24182217_iu2027kl.jpg"
+    "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/11/23/375853.webp"
   },
   {
     "id": "2027-03-28-national-stadium-2faebf",
@@ -308,21 +315,49 @@
     "sold_out": null,
     "expected_attendance": null,
     "is_knockout": null,
-    "notes_zh": "部分报道提及IU巡演日程有延期，请以主办方iMe公告为准",
+    "notes_zh": "开场时间未在页面公布",
     "source_url": "https://tickets.songkick.com/concerts/43535045-iu-at-tm-national-stadium",
     "extra_sources": [
       "https://events.tabnow.my/details.aspx?id=368",
-      "https://myc.my/articles/5459/iu-announces-2027-world-tour-with-two-night-kuala-lumpur-concert-in-march"
+      "https://myc.my/articles/5459/iu-announces-2027-world-tour-with-two-night-kuala-lumpur-concert-in-march",
+      "https://www.malaymail.com/news/showbiz/2026/11/23/iu-to-bring-2027-world-tour-to-kuala-lumpur-for-two-night-concert/244375"
     ],
     "verification": "verified",
     "first_seen": "2026-12-27T00:24+08:00",
-    "last_verified": "2026-12-27T00:24+08:00",
+    "last_verified": "2026-12-31T11:28+08:00",
     "end_earliest": "2027-03-28T22:00+08:00",
     "end_latest": "2027-03-28T23:30+08:00",
     "end_method": "estimate:major_concert",
     "pickup_start": "2027-03-28T21:30+08:00",
     "pickup_end": "2027-03-29T00:00+08:00",
-    "image_url": "https://www.cinemaonline.sg/events/_images/24182217_iu2027kl.jpg"
+    "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/11/23/375853.webp"
+  },
+  {
+    "id": "2027-05-01-unifi-arena-c8343e",
+    "name": "SLAM and EXISTS - The Greatest Hits",
+    "venue_id": "unifi-arena",
+    "date": "2027-05-01",
+    "name_zh": null,
+    "category": "concert",
+    "door_time": null,
+    "start_time": null,
+    "end_time": null,
+    "status": "scheduled",
+    "sold_out": null,
+    "expected_attendance": null,
+    "is_knockout": null,
+    "notes_zh": "开场时间未在页面公布",
+    "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/30/381200.webp",
+    "source_url": "https://newswav.com/article/bigbang-jay-chou-and-a-r-rahman-lead-kl-s-star-studded-2027-concert-calenda-A2612_h029s2",
+    "extra_sources": [],
+    "verification": "verified",
+    "first_seen": "2026-12-31T11:28+08:00",
+    "last_verified": "2026-12-31T11:28+08:00",
+    "end_earliest": null,
+    "end_latest": null,
+    "end_method": "unknown",
+    "pickup_start": null,
+    "pickup_end": null
   },
   {
     "id": "2027-05-08-unifi-arena-3c3e9f",
@@ -338,17 +373,100 @@
     "sold_out": null,
     "expected_attendance": null,
     "is_knockout": null,
-    "notes_zh": null,
+    "notes_zh": "开场时间未在页面公布",
     "source_url": "https://my.bookmyshow.com/en/events/wu-qi-xian-2027/BMSERM27",
-    "extra_sources": [],
+    "extra_sources": [
+      "https://newswav.com/article/bigbang-jay-chou-and-a-r-rahman-lead-kl-s-star-studded-2027-concert-calenda-A2612_h029s2"
+    ],
     "verification": "verified",
     "first_seen": "2026-12-27T00:32+08:00",
-    "last_verified": "2026-12-27T00:32+08:00",
+    "last_verified": "2026-12-31T11:28+08:00",
     "end_earliest": "2027-05-08T22:30+08:00",
     "end_latest": "2027-05-08T23:30+08:00",
     "end_method": "estimate:concert",
     "pickup_start": "2027-05-08T22:00+08:00",
     "pickup_end": "2027-05-09T00:00+08:00",
-    "image_url": "https://cdn-sea.bookmyshow.com/prod/images/202611/83ff11d9-0081-4234-ae16-3597458592ab/og/4525x1768/EricMoo_Banner-1280_x_500_BMS-01-01-compressed.png"
+    "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/30/381200.webp"
+  },
+  {
+    "id": "2027-05-09-unifi-arena-3fd1ba",
+    "name": "World's Best Mom Concert",
+    "venue_id": "unifi-arena",
+    "date": "2027-05-09",
+    "name_zh": null,
+    "category": "concert",
+    "door_time": null,
+    "start_time": null,
+    "end_time": null,
+    "status": "scheduled",
+    "sold_out": null,
+    "expected_attendance": null,
+    "is_knockout": null,
+    "notes_zh": "开场时间未在页面公布",
+    "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/30/381200.webp",
+    "source_url": "https://newswav.com/article/bigbang-jay-chou-and-a-r-rahman-lead-kl-s-star-studded-2027-concert-calenda-A2612_h029s2",
+    "extra_sources": [],
+    "verification": "verified",
+    "first_seen": "2026-12-31T11:28+08:00",
+    "last_verified": "2026-12-31T11:28+08:00",
+    "end_earliest": null,
+    "end_latest": null,
+    "end_method": "unknown",
+    "pickup_start": null,
+    "pickup_end": null
+  },
+  {
+    "id": "2027-06-12-national-stadium-90b611",
+    "name": "A.R. Rahman The Wonderment Tour",
+    "venue_id": "national-stadium",
+    "date": "2027-06-12",
+    "name_zh": null,
+    "category": "concert",
+    "door_time": null,
+    "start_time": null,
+    "end_time": null,
+    "status": "scheduled",
+    "sold_out": null,
+    "expected_attendance": null,
+    "is_knockout": null,
+    "notes_zh": "开场时间未在页面公布",
+    "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/30/381200.webp",
+    "source_url": "https://newswav.com/article/bigbang-jay-chou-and-a-r-rahman-lead-kl-s-star-studded-2027-concert-calenda-A2612_h029s2",
+    "extra_sources": [],
+    "verification": "verified",
+    "first_seen": "2026-12-31T11:28+08:00",
+    "last_verified": "2026-12-31T11:28+08:00",
+    "end_earliest": null,
+    "end_latest": null,
+    "end_method": "unknown",
+    "pickup_start": null,
+    "pickup_end": null
+  },
+  {
+    "id": "2027-06-26-unifi-arena-009b30",
+    "name": "Hujan",
+    "venue_id": "unifi-arena",
+    "date": "2027-06-26",
+    "name_zh": null,
+    "category": "concert",
+    "door_time": null,
+    "start_time": null,
+    "end_time": null,
+    "status": "scheduled",
+    "sold_out": null,
+    "expected_attendance": null,
+    "is_knockout": null,
+    "notes_zh": "开场时间未在页面公布",
+    "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/30/381200.webp",
+    "source_url": "https://newswav.com/article/bigbang-jay-chou-and-a-r-rahman-lead-kl-s-star-studded-2027-concert-calenda-A2612_h029s2",
+    "extra_sources": [],
+    "verification": "verified",
+    "first_seen": "2026-12-31T11:28+08:00",
+    "last_verified": "2026-12-31T11:28+08:00",
+    "end_earliest": null,
+    "end_latest": null,
+    "end_method": "unknown",
+    "pickup_start": null,
+    "pickup_end": null
   }
 ]
